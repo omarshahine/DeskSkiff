@@ -1,12 +1,14 @@
-## DeskSkiff 0.7.2 beta for macOS 26 and later
+## DeskSkiff 0.7.3 beta for macOS 26 and later
 
 Already using DeskSkiff? Choose **DeskSkiff → Check for Updates…** to upgrade. Finish any live sessions before installing.
 
 ### What’s new
 
-- **Remember sign-in on this Mac** now takes you straight to your computers on launch. If the box is already checked, you’re all set. If your session expires, DeskSkiff shows the sign-in page.
-- Choose **File → Show Welcome Window** to change that setting without interrupting a session. Private windows still start at Welcome.
-- The beta now shows only your computers. The offline sample stays in development builds.
+- When a remote desktop sends audio with its video, choose **Listen** to hear it on your Mac. **Mute** silences just that window.
+- **Video only** means the stream has no live audio track. DeskSkiff checks again during playback, so you can listen if audio arrives later. **Waiting for audio** means a track is present but isn’t ready yet.
+- DeskSkiff checks for computers again when Site Manager becomes visible after a background launch.
+
+Audio depends on what the remote desktop sends. The Remote Agent session we tested sent video only. DeskSkiff doesn’t record audio, use your microphone or change the volume on either Mac.
 
 ### First install
 
