@@ -7,7 +7,7 @@
 <h1 align="center">DeskSkiff</h1>
 <p align="center"><strong>Your UniFi remote desktops, each in its own Mac window.</strong></p>
 <p align="center">
-  <a href="https://github.com/omarshahine/DeskSkiff/releases/download/v0.7.2-beta.14/DeskSkiff-0.7.2-14.zip"><img alt="Download DeskSkiff 0.7.2 beta for macOS" src="https://img.shields.io/badge/Download_for_Mac-0.7.2_beta-087caa?logo=apple"></a>
+  <a href="https://github.com/omarshahine/DeskSkiff/releases/download/v0.7.3-beta.15/DeskSkiff-0.7.3-15.zip"><img alt="Download DeskSkiff 0.7.3 beta for macOS" src="https://img.shields.io/badge/Download_for_Mac-0.7.3_beta-087caa?logo=apple"></a>
   <a href="https://github.com/omarshahine/DeskSkiff/actions/workflows/ci.yml"><img alt="Build and tests" src="https://github.com/omarshahine/DeskSkiff/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-287857"></a>
 </p>
@@ -22,7 +22,7 @@ DeskSkiff puts your paired desktops in a native Mac gallery. Search across sites
 
 ## Get started
 
-**[Download DeskSkiff 0.7.2 beta for Mac](https://github.com/omarshahine/DeskSkiff/releases/download/v0.7.2-beta.14/DeskSkiff-0.7.2-14.zip)** · [Release notes and checksum](https://github.com/omarshahine/DeskSkiff/releases/tag/v0.7.2-beta.14) · [Build from source](#build-from-source)
+**[Download DeskSkiff 0.7.3 beta for Mac](https://github.com/omarshahine/DeskSkiff/releases/download/v0.7.3-beta.15/DeskSkiff-0.7.3-15.zip)** · [Release notes and checksum](https://github.com/omarshahine/DeskSkiff/releases/tag/v0.7.3-beta.15) · [Build from source](#build-from-source)
 
 The universal app runs on Apple silicon and Intel Macs with **macOS 26 or later**. It’s signed with Developer ID and notarized by Apple.
 
@@ -50,7 +50,7 @@ Remembered windows check Site Manager for your current computers each time they 
 
 ## Can I hear the remote computer?
 
-Starting with the 0.7.3 source build, choose **Listen** in the session window when Site Manager supplies a live audio track with the video. **Mute** silences just that window. **Waiting for audio** means the track is present but isn’t ready yet.
+Choose **Listen** in the session window when Site Manager supplies a live audio track with the video. **Mute** silences just that window. **Waiting for audio** means the track is present but isn’t ready yet.
 
 **Video only** means the remote video stream has no live audio track. DeskSkiff checks again during playback in case audio arrives later. Turning up the volume on your Mac can’t add missing audio.
 
